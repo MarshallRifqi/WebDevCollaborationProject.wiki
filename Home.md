@@ -1,19 +1,17 @@
-# WebDevCollaborationProject
+# Wiki Repositori Tugas Kelompok
 
+## Bab 1 - Version Control Git
 
-Repository Kelompok 2 Tugas Kelompok BAB 1. Version Control Git.
+- Membuat Collaboration Repositori Tugas Kelompok 2
+- Melakukan Operasi Dasar Git
+- Membuat Issues pada Repositori Kelompok
+- Implementasikan CI/CD pada Repositori Kelompok
+- Membuat Laporan Individu pada Tugas Kelompok Bab 1 - Version Control Git.
 
+## Bab 2 - Basic Web
 
-## Proyek
-**Langkah-langkah menjalan proyek**
-
-1. Melakukan git clone/download repository.
-
-```
-https://github.com/MarshallRifqi/WebDevCollaborationProject.git
-```
-
-2. Masuk ke dalam folder dan buka file berformat `.html`.
-
-3. Browser akan otomatis terbuka dan proyek berhasil dijalankan.
-
+- Membuat Proyek HTML - CSS Sederhana di Repositori Tugas Kelompok - 2
+- CSS & Layouting pada proyek kelompok
+- Menambahkan interaksi pada JavaScript (opsional)
+- Melakukan Debugging pada proyek kelompok
+- Presentasi proyek kelompok 2.
